@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nyria Graber Rodriguez</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@200;300;400&family=Barlow:wght@200;300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="fade-in">
+
+  <!-- ══ HEADER ══ -->
+  <header>
+    <div class="name-block">
+      Nyria Graber<br>Rodriguez
+    </div>
+    <div class="contact-block">
+      <a href="mailto:your@email.com">your@email.com</a>
+      <a href="https://instagram.com/yourhandle" target="_blank">@yourhandle</a>
+      <span>Switzerland · 2026</span>
+    </div>
+  </header>
+
+  <!-- ══ SLIDER ══ -->
+  <!--
+    Pour ajouter une image dans un slide :
+    1. Mets ton image dans le dossier assets/
+    2. Remplace <div class="slide-visual">0X</div>
+       par <img class="slide-img" src="assets/ton-image.jpg" alt="Nom du projet" />
+  -->
+  <section class="slider-section">
+    <div class="slides" id="slides">
+
+      <div class="slide">
+        <div class="slide-visual">01</div>
+        <div class="slide-info">
+          <p class="slide-num">01 / 04</p>
+          <h2 class="slide-title">Project Name</h2>
+          <p class="slide-tag">Web Development · 2026</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-visual">02</div>
+        <div class="slide-info">
+          <p class="slide-num">02 / 04</p>
+          <h2 class="slide-title">Project Name</h2>
+          <p class="slide-tag">Design · 2025</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-visual">03</div>
+        <div class="slide-info">
+          <p class="slide-num">03 / 04</p>
+          <h2 class="slide-title">Project Name</h2>
+          <p class="slide-tag">Python · 2025</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-visual">04</div>
+        <div class="slide-info">
+          <p class="slide-num">04 / 04</p>
+          <h2 class="slide-title">Project Name</h2>
+          <p class="slide-tag">Full Stack · 2024</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Dots de navigation -->
+    <div class="dots" id="dots">
+      <div class="dot active" onclick="goTo(0)"></div>
+      <div class="dot" onclick="goTo(1)"></div>
+      <div class="dot" onclick="goTo(2)"></div>
+      <div class="dot" onclick="goTo(3)"></div>
+    </div>
+
+    <p class="scroll-hint">Scroll ↓</p>
+  </section>
+
+  <!-- ══ BANNIÈRE UNDER CONSTRUCTION ══ -->
+  <div class="construction">
+    <span class="construction-label">● Currently in progress</span>
+    <p class="construction-text">
+      This site is being built right now — come back soon.<br>
+      <em>Things worth seeing take a little time.</em>
+    </p>
+  </div>
+
+  <!-- ══ ABOUT ══ -->
+  <section class="about-section">
+    <p class="about-header">About</p>
+    <p>
+      I'm <strong>Nyria</strong>, a developer in training based in Switzerland,
+      currently completing my <strong>CFC Informaticien</strong>.
+      I build things that work well and look considered — code meets design, details matter.
+      This portfolio is a work in progress, just like me.
+    </p>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <span>© 2026 Nyria Graber Rodriguez</span>
+    <span>nyria-graber.ch</span>
+  </footer>
+
+  <script src="js/slider.js"></script>
+
+</body>
+</html>
